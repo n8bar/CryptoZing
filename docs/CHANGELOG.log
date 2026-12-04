@@ -1128,3 +1128,6 @@ M22 now drafts itemized invoices as Phase 1 and an owner-scoped create, optional
 
 2026-11-15 | M22 closed
 Line items and the polling developer API are live on prod, and every exit criterion is met. The milestone doc carries the x prefix; PLAN, README, AGENTS, and the M22 specs and strategies point at it. M23 is next, with its draft scope awaiting review.
+
+2026-11-29 | M23 phase worklists drafted
+Each M23 phase has a draft strategy doc, imported into the Do It List under its phase. Phase 3 adds a 2026–2027 SEO strategy that covers AI answers, plus AI tools for the SEO work. Each phase is scoped further when its review comes up. The milestone doc and README link the strategies.

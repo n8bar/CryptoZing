@@ -44,19 +44,25 @@ CryptoZing leaves M23 with an evidence-backed post-launch discovery baseline, co
 ## Current Focus
 
 - Active phase: **None — milestone scope is awaiting review.**
-- Next action after approval: draft the detailed M23.1 strategy from the approved phase boundary and baseline requirements.
+- Next action: review each phase's worklist in Do It List, starting with Phase 1. Each phase gets scoped to atomic Tasks when we visit it, nested as deep as its work needs.
 
 ## Phase Rollup
 
 ### [ ] Phase 1 — Post-launch discovery baseline and full-surface audit %<10547>
 
+Strategy: [23.1](../strategies/23.1_DISCOVERY_BASELINE_SURFACE_AUDIT.md).
+
 Reconcile live crawl/index behavior with Search Console, Bing, Umami, referrer, branded-search, and repository evidence; inventory the active and legacy/recovery public surfaces plus intentional exclusions; approve a concrete audit rubric; verify the apex was re-crawled after the M21 cutover; and turn confirmed gaps into a prioritized finding register with accountable dispositions.
 
 ### [ ] Phase 2 — Audience, positioning, and channel strategy %<10548>
 
+Strategy: [23.2](../strategies/23.2_AUDIENCE_POSITIONING_CHANNELS.md).
+
 Choose the primary audience and hosted/self-hosted message hierarchy, map its problems and search intent to the right destination pages and calls to action, establish consistent branded identity where disambiguation is needed, and approve a ranked set of measurable channel experiments with owners, time/cost bounds, and stop/continue rules.
 
 ### [ ] Phase 3 — SEO remediation and content alignment %<10549>
+
+Strategy: [23.3](../strategies/23.3_SEO_STRATEGY_AND_REMEDIATION.md).
 
 Resolve the prioritized technical, on-page, structured-data, internal-link, page-experience, crawl/index, and publication-notification findings across the app and content repositories; align affected content with the approved positioning; update content priorities when evidence supports it; and re-run the audit to verify the result.
 
@@ -64,19 +70,27 @@ After Phase 1, Phase 2 and the technical-only portion of Phase 3 may proceed in 
 
 ### [ ] Phase 4 — Recurring practice and activation handoff %<10550>
 
+Strategy: [23.4](../strategies/23.4_RECURRING_PRACTICE_HANDOFF.md).
+
 Run the first internal measurement/discovery review, document the repeatable operating playbook, add genuinely time-triggered measurement, content, engagement, and legitimate outreach reviews to [`milestones.ics`](../milestones.ics) with owners, expected outputs, and decision thresholds, and prepare the first low-cost marketing experiment as a ready-to-run brief. Spending, public posting, or contacting third parties remains outside the milestone unless separately authorized.
 
 ### [ ] Phase 5 — Product backlog selection and feature specifications %<10551>
 
+Strategy: [23.5](../strategies/23.5_BACKLOG_SELECTION_SPECS.md).
+
 Select only the backlog features justified by open-beta evidence and remaining capacity, approve the canonical feature requirements and acceptance boundaries, identify dependencies and rollout risk, and reforecast the milestone before code begins if the selected bundle cannot fit the current schedule. Candidates for the bundle include watching the addresses of deleted invoices ([#198](https://github.com/n8bar/CryptoZing/issues/198)).
 
 ### [ ] Phase 6 — Dev implementation and thorough verification %<10552>
+
+Strategy: [23.6](../strategies/23.6_DEV_BUILD_AND_VERIFICATION.md).
 
 Implement each selected feature on dev from its approved spec and strategy, including migrations and cross-surface behavior; run targeted, regression, full Sail, browser, mobile, accessibility, and applicable operational tests; and resolve or explicitly disposition every finding before proposing a production release.
 
 Independent selected features may use separate path-scoped workstreams after their specs are approved. If payment-event webhooks are selected, define signed events, consumer replay handling, delivery retries, and operational verification in their approved spec and strategy.
 
 ### [ ] Phase 7 — Controlled production rollout and live validation %<10553>
+
+Strategy: [23.7](../strategies/23.7_PRODUCTION_ROLLOUT.md).
 
 Release only the dev-verified feature set through the approved production procedure, apply and verify migrations safely, smoke the affected issuer/client/public flows, recheck any discovery or content-promise surface changed by the release, confirm service health and background processing, and record the live verdict plus any backout or follow-up disposition.
 
