@@ -86,8 +86,8 @@ The goal is a smoother path between **invoice created** and **invoice settled**.
 
 ## Stack
 
-- **Laravel 12**
-- **PHP 8.2+**
+- **Laravel 13**
+- **PHP 8.3+**
 - **MySQL 8**
 - **Blade + Alpine.js + Tailwind CSS**
 - **Vite**
