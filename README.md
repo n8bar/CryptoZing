@@ -86,8 +86,8 @@ The goal is a smoother path between **invoice created** and **invoice settled**.
 
 ## Stack
 
-- **Laravel 12**
-- **PHP 8.2+**
+- **Laravel 13**
+- **PHP 8.3+**
 - **MySQL 8**
 - **Blade + Alpine.js + Tailwind CSS**
 - **Vite**
@@ -210,7 +210,8 @@ docker/      Container setup
 - Quick start: [`docs/ops/get-live/QUICK_START.md`](docs/ops/get-live/QUICK_START.md)
 - Self-host guide: [`docs/ops/get-live/README.md`](docs/ops/get-live/README.md)
 - Running a server & halt procedure: [`docs/ops/RUNNING_THE_SERVER.md`](docs/ops/RUNNING_THE_SERVER.md)
-- Active milestone draft: [`docs/milestones/22_LINE_ITEMS_DEVELOPER_API.md`](docs/milestones/22_LINE_ITEMS_DEVELOPER_API.md) (M22; line items and a polling-based developer API). Upcoming draft: [`docs/milestones/23_OPEN_BETA_PRODUCT_GROWTH.md`](docs/milestones/23_OPEN_BETA_PRODUCT_GROWTH.md) (M23; growth and later product selection). Closed: [`docs/milestones/x21_OB_DEPLOYMENT.md`](docs/milestones/x21_OB_DEPLOYMENT.md) (M21)
+- Upcoming draft: [`docs/milestones/23_OPEN_BETA_PRODUCT_GROWTH.md`](docs/milestones/23_OPEN_BETA_PRODUCT_GROWTH.md) (M23; growth and later product selection). Closed: [`docs/milestones/x22_LINE_ITEMS_DEVELOPER_API.md`](docs/milestones/x22_LINE_ITEMS_DEVELOPER_API.md) (M22), [`docs/milestones/x21_OB_DEPLOYMENT.md`](docs/milestones/x21_OB_DEPLOYMENT.md) (M21)
+- M23 phase strategies (drafts): [Discovery baseline and surface audit](docs/strategies/23.1_DISCOVERY_BASELINE_SURFACE_AUDIT.md), [Audience, positioning, and channels](docs/strategies/23.2_AUDIENCE_POSITIONING_CHANNELS.md), [SEO strategy and remediation](docs/strategies/23.3_SEO_STRATEGY_AND_REMEDIATION.md), [Recurring practice and handoff](docs/strategies/23.4_RECURRING_PRACTICE_HANDOFF.md), [Backlog selection and specs](docs/strategies/23.5_BACKLOG_SELECTION_SPECS.md), [Dev build and verification](docs/strategies/23.6_DEV_BUILD_AND_VERIFICATION.md), [Production rollout](docs/strategies/23.7_PRODUCTION_ROLLOUT.md)
 - M21 phase strategies: [Prepare the in-place release](docs/strategies/x21.1_PRE_DEPLOY_VERIFICATION.md), [Switch to the apex and open beta](docs/strategies/x21.2_DEPLOY_AND_CUTOVER.md), [Verify the public result and sign off](docs/strategies/x21.3_ROLLOUT_VERIFICATION_SIGNOFF.md)
 - Retrospective milestone history: [MS1](docs/milestones/x1_OWNERSHIP_ACCESS.md), [MS2](docs/milestones/x2_INVOICE_UX_FOUNDATIONS.md), [MS3](docs/milestones/x3_TEST_HARDENING.md), [MS4](docs/milestones/x4_RATE_CURRENCY_CORRECTNESS.md), [MS5](docs/milestones/x5_WALLET_ONBOARDING_DERIVED_ADDRESSES.md), [MS6](docs/milestones/x6_BLOCKCHAIN_PAYMENT_DETECTION.md), [MS7](docs/milestones/x7_PARTIAL_PAYMENTS_OUTSTANDING_SUMMARIES.md), [MS8](docs/milestones/x8_INVOICE_DELIVERY_AUTO_RECEIPTS.md), [MS9](docs/milestones/x9_PRINT_PUBLIC_POLISH.md), [MS10](docs/milestones/x10_USER_SETTINGS.md), [MS11](docs/milestones/x11_OBSERVABILITY_SAFETY.md), [MS12](docs/milestones/x12_PAYMENT_ADDRESS_ACCURACY.md)
 - Onboarding Part 1 spec: [`docs/specs/ONBOARD_SPEC.md`](docs/specs/ONBOARD_SPEC.md)

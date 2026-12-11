@@ -58,6 +58,7 @@ Keep these in sync with every merge or scope change.
 6. Add or rename an item in the Initiative, then make the doc match word for word.
 7. Keep items under 200 characters. Put extra notes on an indented line below; it becomes the description.
 8. Write notes inside a checklist as plain text, not bullets. Bullets become Tasks.
+9. Owner cues such as `[User]` start a Task's description, not its title. In the doc, put the cue on the indented line below the item.
 
 ## Reference notation
 
