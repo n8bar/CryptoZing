@@ -68,8 +68,8 @@ class AlphaAccessGateTest extends TestCase
         $response = $this->post('/register', [
             'name' => 'Gate Tester',
             'email' => 'gate-tester@example.com',
-            'password' => 'password',
-            'password_confirmation' => 'password',
+            'password' => 'Tidal-Lantern-Orbit-42',
+            'password_confirmation' => 'Tidal-Lantern-Orbit-42',
         ]);
 
         $this->assertGuest();
@@ -92,8 +92,8 @@ class AlphaAccessGateTest extends TestCase
         $response = $this->post('/register', [
             'name' => 'Gate Off Tester',
             'email' => 'gate-off@example.com',
-            'password' => 'password',
-            'password_confirmation' => 'password',
+            'password' => 'Tidal-Lantern-Orbit-42',
+            'password_confirmation' => 'Tidal-Lantern-Orbit-42',
         ]);
 
         $this->assertAuthenticated();

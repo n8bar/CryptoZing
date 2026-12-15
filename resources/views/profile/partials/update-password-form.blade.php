@@ -45,7 +45,7 @@
         <div>
             <x-input-label for="update_password_password" :value="__('New Password')" />
             <div class="relative mt-1">
-                <x-text-input id="update_password_password" name="password" x-bind:type="showNewPassword ? 'text' : 'password'" class="block w-full pr-12" autocomplete="new-password" />
+                <x-text-input id="update_password_password" name="password" x-bind:type="showNewPassword ? 'text' : 'password'" class="block w-full pr-12" aria-describedby="update_password_rules" autocomplete="new-password" />
                 <button
                     type="button"
                     class="absolute inset-y-0 right-0 flex min-w-11 items-center justify-center rounded-r-md px-3 text-slate-500 transition hover:text-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 dark:text-slate-300 dark:hover:text-white dark:focus:ring-offset-slate-900"
@@ -68,7 +68,18 @@
                     </svg>
                 </button>
             </div>
-            <x-input-error :messages="$errors->updatePassword->get('password')" class="mt-2" />
+            <x-password-rules id="update_password_rules" class="mt-2 text-gray-600" :two-factor="$user->hasAnyTwoFactorEnabled()" />
+            @if ($errors->updatePassword->has('password'))
+                <ul class="mt-2 text-sm text-red-600 space-y-1">
+                    @foreach ($errors->updatePassword->get('password') as $message)
+                        @if ($message === \App\Rules\NewPassword::TOO_SHORT_OFFER_TWO_FACTOR)
+                            <li>{{ __('Use at least 15 characters, or turn on') }} <a href="#two-factor" class="underline">{{ __('two-factor authentication') }}</a> {{ __('to use 8.') }}</li>
+                        @else
+                            <li>{{ $message }}</li>
+                        @endif
+                    @endforeach
+                </ul>
+            @endif
         </div>
 
         <div>

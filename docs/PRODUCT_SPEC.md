@@ -56,6 +56,15 @@ Issuers create invoices in USD, derive a unique Bitcoin receive address per invo
 - Public links are the only intended unauthenticated invoice surface and must remain public-safe.
 - Denied or missing-resource states must avoid leaking issuer data and should preserve a clear, friendly recovery path.
 
+### Passwords
+- The rules apply wherever a password is set: sign-up, account settings, and reset. Existing passwords keep working.
+- A password needs at least 15 characters, or 8 when the account has two-factor authentication on. Sign-up has no two-factor yet, so it needs 15.
+- It needs two of: a numeral, a symbol, upper and lower case. Under 15 characters, it needs all three.
+- It is refused when it is one of the NCSC's top 100,000 leaked passwords, a single dictionary word, only repeated or sequential characters, "CryptoZing", or the person's own name or email.
+- Each refusal also catches small changes: numerals and symbols added to the ends, or letters swapped for look-alikes.
+- The lists live in the app; checking a password sends nothing anywhere.
+- Each form shows the account's own rules and says why a password was refused.
+
 ### Currency and invoice model
 - `amount_usd` is canonical for invoice settlement. It is the sum of the invoice's lines per [`docs/specs/LINE_ITEMS.md`](specs/LINE_ITEMS.md).
 - BTC values are derived display and payment-request values, not the source of truth for settlement.

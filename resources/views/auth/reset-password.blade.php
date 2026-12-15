@@ -15,7 +15,8 @@
         <!-- Password -->
         <div class="mt-4 space-y-2">
             <label for="password" class="block text-sm font-semibold auth-heading">{{ __('Password') }}</label>
-            <x-text-input id="password" class="block w-full auth-input" type="password" name="password" required autocomplete="new-password" />
+            <x-text-input id="password" class="block w-full auth-input" type="password" name="password" aria-describedby="password-rules" required autocomplete="new-password" />
+            <x-password-rules id="password-rules" class="auth-muted" :two-factor="$twoFactor" />
             <x-input-error :messages="$errors->get('password')" class="mt-2" />
         </div>
 
