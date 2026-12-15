@@ -38,7 +38,6 @@ class PasswordRulesTest extends TestCase
     {
         return [
             'under 8' => ['Aa1!xyz', NewPassword::TOO_SHORT],
-            '8 to 14' => ['Vq7#mZ2pLk', NewPassword::TOO_SHORT_OFFER_TWO_FACTOR],
             'one kind at 15' => ['vqmzplkrtwnbxcd7', NewPassword::MIX_TWO],
             'leaked' => ['avengedsevenfold', NewPassword::LEAKED],
             'leaked with swaps' => ['P@ssw0rd2024!!!!', NewPassword::LEAKED_CHANGED],
@@ -63,6 +62,10 @@ class PasswordRulesTest extends TestCase
             foreach (self::refusals() as $label => [$password, $reason]) {
                 $cases["{$place}: {$label}"] = [$place, $password, $reason];
             }
+
+            $cases["{$place}: 8 to 14"] = [$place, 'Vq7#mZ2pLk', $place === 'account'
+                ? NewPassword::TOO_SHORT_OFFER_TWO_FACTOR
+                : NewPassword::TOO_SHORT_SIGN_IN_FOR_TWO_FACTOR];
         }
 
         return $cases;
@@ -116,7 +119,7 @@ class PasswordRulesTest extends TestCase
     public function test_every_reason_shows_at_once(): void
     {
         $this->assertSame(
-            [NewPassword::TOO_SHORT_OFFER_TWO_FACTOR, NewPassword::MIX_TWO, NewPassword::LEAKED, NewPassword::WORD],
+            [NewPassword::TOO_SHORT_SIGN_IN_FOR_TWO_FACTOR, NewPassword::MIX_TWO, NewPassword::LEAKED, NewPassword::WORD],
             $this->passwordErrors('sign-up', 'password'),
         );
     }
@@ -190,7 +193,7 @@ class PasswordRulesTest extends TestCase
             'password_confirmation' => 'Vq7#mZ2pLk',
         ])->baseResponse->getSession()->get('errors')->get('password');
 
-        $this->assertContains(NewPassword::TOO_SHORT_OFFER_TWO_FACTOR, $errors);
+        $this->assertContains(NewPassword::TOO_SHORT_SIGN_IN_FOR_TWO_FACTOR, $errors);
     }
 
     /** @return list<string> */

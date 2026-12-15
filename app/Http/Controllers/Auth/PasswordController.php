@@ -17,7 +17,7 @@ class PasswordController extends Controller
     {
         $validated = $request->validateWithBag('updatePassword', [
             'current_password' => ['required', 'current_password'],
-            'password' => ['required', 'string', NewPassword::forUser($request->user()), 'confirmed'],
+            'password' => ['required', 'string', NewPassword::forUser($request->user(), signedIn: true), 'confirmed'],
         ]);
 
         $request->user()->update([

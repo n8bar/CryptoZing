@@ -21,6 +21,8 @@ class NewPassword implements ValidationRule
 
     public const TOO_SHORT_OFFER_TWO_FACTOR = 'Use at least 15 characters, or turn on two-factor authentication to use 8.';
 
+    public const TOO_SHORT_SIGN_IN_FOR_TWO_FACTOR = 'Use at least 15 characters, or sign in and enable 2FA to allow 8.';
+
     public const TOO_SHORT_WITH_TWO_FACTOR = 'Use at least 8 characters.';
 
     public const MIX_TWO = 'Use two of these: a numeral, a symbol, upper and lower case.';
@@ -56,10 +58,12 @@ class NewPassword implements ValidationRule
     /**
      * @param  bool  $twoFactor  The account has two-factor authentication on.
      * @param  array<int, mixed>  $details  The person's own name and email.
+     * @param  bool  $signedIn  Set on account settings, where two-factor can be turned on.
      */
     public function __construct(
         private readonly bool $twoFactor = false,
         private readonly array $details = [],
+        private readonly bool $signedIn = false,
     ) {}
 
     /**
@@ -67,13 +71,13 @@ class NewPassword implements ValidationRule
      *
      * @param  array<int, mixed>  $details
      */
-    public static function forUser(?User $user, array $details = []): self
+    public static function forUser(?User $user, array $details = [], bool $signedIn = false): self
     {
         if ($user) {
             $details = [...$details, $user->name, $user->email];
         }
 
-        return new self($user?->hasAnyTwoFactorEnabled() ?? false, $details);
+        return new self($user?->hasAnyTwoFactorEnabled() ?? false, $details, $signedIn);
     }
 
     public function validate(string $attribute, mixed $value, Closure $fail): void
@@ -102,7 +106,7 @@ class NewPassword implements ValidationRule
         } elseif (! $this->twoFactor && $length < self::SHORT_WITH_TWO_FACTOR) {
             $reasons[] = self::TOO_SHORT;
         } elseif (! $this->twoFactor && $length < self::LONG) {
-            $reasons[] = self::TOO_SHORT_OFFER_TWO_FACTOR;
+            $reasons[] = $this->signedIn ? self::TOO_SHORT_OFFER_TWO_FACTOR : self::TOO_SHORT_SIGN_IN_FOR_TWO_FACTOR;
         }
 
         // Only two-factor allows a password under 15, so only it needs all three.
