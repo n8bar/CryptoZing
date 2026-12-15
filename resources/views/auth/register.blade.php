@@ -23,6 +23,7 @@
                 <x-text-input id="password" class="block w-full auth-input pr-12"
                                 x-bind:type="showPassword ? 'text' : 'password'"
                                 name="password"
+                                aria-describedby="password-rules"
                                 required autocomplete="new-password" />
                 <button
                     type="button"
@@ -47,6 +48,7 @@
                 </button>
             </div>
 
+            <x-password-rules id="password-rules" class="auth-muted" />
             <x-input-error :messages="$errors->get('password')" class="mt-2" />
         </div>
 
