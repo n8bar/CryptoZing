@@ -33,8 +33,8 @@ class RegistrationTest extends TestCase
         $response = $this->post('/register', [
             'name' => 'Test User',
             'email' => 'test@example.com',
-            'password' => 'password',
-            'password_confirmation' => 'password',
+            'password' => 'Tidal-Lantern-Orbit-42',
+            'password_confirmation' => 'Tidal-Lantern-Orbit-42',
         ]);
 
         // Alpha gate (default on): the account exists but lands pending, with
@@ -51,8 +51,8 @@ class RegistrationTest extends TestCase
         $response = $this->post('/register', [
             'name' => 'Test User',
             'email' => $email,
-            'password' => 'password',
-            'password_confirmation' => 'password',
+            'password' => 'Tidal-Lantern-Orbit-42',
+            'password_confirmation' => 'Tidal-Lantern-Orbit-42',
         ]);
 
         $response->assertRedirect(route('approval.pending'));

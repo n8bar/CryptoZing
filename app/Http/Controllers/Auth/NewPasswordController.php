@@ -4,13 +4,13 @@ namespace App\Http\Controllers\Auth;
 
 use App\Http\Controllers\Controller;
 use App\Models\User;
+use App\Rules\NewPassword;
 use Illuminate\Auth\Events\PasswordReset;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Facades\Password;
 use Illuminate\Support\Str;
-use Illuminate\Validation\Rules;
 use Illuminate\View\View;
 
 class NewPasswordController extends Controller
@@ -20,7 +20,12 @@ class NewPasswordController extends Controller
      */
     public function create(Request $request): View
     {
-        return view('auth.reset-password', ['request' => $request]);
+        $user = $this->tokenHolder($request->email, $request->route('token'));
+
+        return view('auth.reset-password', [
+            'request' => $request,
+            'twoFactor' => $user?->hasAnyTwoFactorEnabled() ?? false,
+        ]);
     }
 
     /**
@@ -33,7 +38,10 @@ class NewPasswordController extends Controller
         $request->validate([
             'token' => ['required'],
             'email' => ['required', 'email'],
-            'password' => ['required', 'confirmed', Rules\Password::defaults()],
+            'password' => ['required', 'string', 'confirmed', NewPassword::forUser(
+                $this->tokenHolder($request->input('email'), $request->input('token')),
+                [$request->input('email')],
+            )],
         ]);
 
         // Here we will attempt to reset the user's password. If it is successful we
@@ -58,5 +66,21 @@ class NewPasswordController extends Controller
                     ? redirect()->route('login')->with('status', __($status))
                     : back()->withInput($request->only('email'))
                         ->withErrors(['email' => __($status)]);
+    }
+
+    /**
+     * The account a reset link belongs to, only while its token is valid, so
+     * the form never shows whether an email has an account or two-factor on.
+     */
+    private function tokenHolder(mixed $email, mixed $token): ?User
+    {
+        if (! is_string($email) || ! is_string($token) || $email === '' || $token === '') {
+            return null;
+        }
+
+        $broker = Password::broker();
+        $user = $broker->getUser(['email' => $email]);
+
+        return $user instanceof User && $broker->tokenExists($user, $token) ? $user : null;
     }
 }
