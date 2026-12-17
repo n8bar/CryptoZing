@@ -1,6 +1,6 @@
 # MS23 - Open Beta Product & Growth Iteration
 
-Status: Rescheduled draft for review; growth direction confirmed, exact phase scope not approved for implementation.
+Status: Phase 1 approved; Phases 2–7 await review.
 Drafted: 2026-09-09; moved to M23 on 2026-09-28.
 Parent: [PLAN.md](../PLAN.md)
 
@@ -43,8 +43,8 @@ CryptoZing leaves M23 with an evidence-backed post-launch discovery baseline, co
 
 ## Current Focus
 
-- Active phase: **None — milestone scope is awaiting review.**
-- Next action: review each phase's worklist in Do It List, starting with Phase 1. Each phase gets scoped to atomic Tasks when we visit it, nested as deep as its work needs.
+- Active phase: **Phase 1** — [23.1](../strategies/23.1_DISCOVERY_BASELINE_SURFACE_AUDIT.md).
+- Next action: work 23.1 §1 and §2. Review each later phase's worklist before it starts.
 
 ## Phase Rollup
 
