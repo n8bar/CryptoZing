@@ -50,7 +50,7 @@ Keep these in sync with every merge or scope change.
 
 ## Do It List mirror
 
-1. The [CryptoZing Initiative](https://doitlist.dev.n8bar.online/initiatives/23e5731e-590e-4502-9f86-eadfabcfcfa1) is the to-do list. `PLAN.md`, milestone docs, and strategy docs copy it.
+1. The [CryptoZing Initiative](https://doitlist.app/initiatives/23e5731e-590e-4502-9f86-eadfabcfcfa1) is the to-do list. `PLAN.md`, milestone docs, and strategy docs copy it.
 2. Change the Initiative first, then the doc, in the same session. Read the docs freely; check the Initiative before changing it.
 3. Shape: milestone, then phase, then action group, then item. Exit Criteria sit under their milestone or phase.
 4. Each checklist line ends with its Task's `%<number>`. Old stamps from before 2026-09-29 are Task ids: read `%<412>` as `%<i412>`.
