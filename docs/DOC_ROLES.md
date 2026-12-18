@@ -53,7 +53,7 @@ Keep these in sync with every merge or scope change.
 1. The [CryptoZing Initiative](https://doitlist.app/initiatives/23e5731e-590e-4502-9f86-eadfabcfcfa1) is the to-do list. `PLAN.md`, milestone docs, and strategy docs copy it.
 2. Change the Initiative first, then the doc, in the same session. Read the docs freely; check the Initiative before changing it.
 3. Shape: milestone, then phase, then action group, then item. Exit Criteria sit under their milestone or phase.
-4. Each checklist line ends with its Task's `%<number>`. Old stamps from before 2026-09-29 are Task ids: read `%<412>` as `%<i412>`.
+4. Each checklist line ends with its Task's `%<number>`.
 5. Finish an item with `done %<number> --mirror <doc> --section "<heading>"`. Tick headings by hand.
 6. Add or rename an item in the Initiative, then make the doc match word for word.
 7. Keep items under 200 characters. Put extra notes on an indented line below; it becomes the description.

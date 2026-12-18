@@ -34,14 +34,14 @@ Verify corrected derivations against stored public keys, run targeted watcher ch
 
 ## Exit Criteria
 
-- [x] BIP84 external-chain derivation is locked by known testnet and mainnet vectors and rejects a network mismatch. %<8539>
-- [x] A dry-run-first command can inspect and selectively repair existing invoice addresses. %<8540>
-- [x] Paid/partial invoices require explicit options before their addresses or payment history can be reset. %<8541>
-- [x] Unconfirmed payments produce pending state and cannot settle an invoice. %<8542>
-- [x] Confirmed per-payment USD totals drive partial and paid state. %<8543>
-- [x] Missing unconfirmed transactions are removed before totals and state are recomputed. %<8544>
-- [x] Eligible small balances require explicit owner action and leave an adjustment-ledger record. %<8545>
-- [x] Corrected testnet invoices pass derivation comparison and targeted watcher sanity checks. %<8546>
+- [x] BIP84 external-chain derivation is locked by known testnet and mainnet vectors and rejects a network mismatch. %<993>
+- [x] A dry-run-first command can inspect and selectively repair existing invoice addresses. %<994>
+- [x] Paid/partial invoices require explicit options before their addresses or payment history can be reset. %<995>
+- [x] Unconfirmed payments produce pending state and cannot settle an invoice. %<996>
+- [x] Confirmed per-payment USD totals drive partial and paid state. %<997>
+- [x] Missing unconfirmed transactions are removed before totals and state are recomputed. %<998>
+- [x] Eligible small balances require explicit owner action and leave an adjustment-ledger record. %<999>
+- [x] Corrected testnet invoices pass derivation comparison and targeted watcher sanity checks. %<1000>
 
 ## Historical boundary
 

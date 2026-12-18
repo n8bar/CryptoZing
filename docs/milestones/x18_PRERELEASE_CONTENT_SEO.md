@@ -21,20 +21,20 @@ Parent execution doc: [`docs/PLAN.md`](../PLAN.md)
 
 ## Phase Rollup
 
-### [x] Phase 1 — CMS Selection & Staging Setup %<9463>
+### [x] Phase 1 — CMS Selection & Staging Setup %<1852>
 Select a CMS and staging workflow as joint decisions — staging requirements may influence the CMS choice and vice versa. Set both up and confirm the full publish pipeline works end-to-end before any content is written.
 
-### [x] Phase 2 — Content Audit & Production %<9464>
+### [x] Phase 2 — Content Audit & Production %<1853>
 Audit the existing Helpful Notes, make Adapt/Inspire/Skip decisions, and produce all planned content. Move directly from audit decision to writing for each piece.
 
-### [x] Phase 3 — Site Architecture, Publishing & SEO Hygiene %<9465>
+### [x] Phase 3 — Site Architecture, Publishing & SEO Hygiene %<1854>
 Wire up the full multi-page structure, internal linking, and navigation around the Phase 2 content. Publish everything live. Update `sitemap.xml` and run a final signal check against the MS15 baseline.
 
 ## Exit Criteria
-- [x] CMS and staging workflow selected, set up, and verified end-to-end (Phase 1). %<9551>
-- [x] Content plan approved before Phase 2 writing begins. %<9552>
-- [x] At least 4 articles or adapted Helpful Notes published on the live site, targeting stable educational queries. %<9553>
-- [x] `site/` supports multiple pages with a working staging path. %<9554>
-- [x] `sitemap.xml` reflects all published content with accurate `lastmod`. %<9555>
-- [x] MS15 SEO baseline intact and extended — no regressions in indexing, canonical, robots, or sitemap signals. %<9556>
-- [x] Video: shipped — published to YouTube. %<9557>
+- [x] CMS and staging workflow selected, set up, and verified end-to-end (Phase 1). %<1940>
+- [x] Content plan approved before Phase 2 writing begins. %<1941>
+- [x] At least 4 articles or adapted Helpful Notes published on the live site, targeting stable educational queries. %<1942>
+- [x] `site/` supports multiple pages with a working staging path. %<1943>
+- [x] `sitemap.xml` reflects all published content with accurate `lastmod`. %<1944>
+- [x] MS15 SEO baseline intact and extended — no regressions in indexing, canonical, robots, or sitemap signals. %<1945>
+- [x] Video: shipped — published to YouTube. %<1946>
