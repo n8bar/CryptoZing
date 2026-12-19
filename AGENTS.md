@@ -33,7 +33,7 @@
 - Small copy-only view tweaks don't need a PR — commit straight to `main` or let them ride another PR.
 
 ## Do It List
-- The [CryptoZing Initiative](https://doitlist.dev.n8bar.online/initiatives/23e5731e-590e-4502-9f86-eadfabcfcfa1) is the to-do list. The docs copy it. Rules: [`docs/DOC_ROLES.md`](docs/DOC_ROLES.md#do-it-list-mirror).
+- The [CryptoZing Initiative](https://doitlist.app/initiatives/23e5731e-590e-4502-9f86-eadfabcfcfa1) is the to-do list. The docs copy it. Rules: [`docs/DOC_ROLES.md`](docs/DOC_ROLES.md#do-it-list-mirror).
 - Use the skill's CLI, not the MCP server: `python3 .claude/skills/doitlist/scripts/doitlist.py <verb>`. Source `~/.config/doitlist/cli.env` and `~/.config/doitlist/mcp.env` first.
 - The skill is a copy of `/opt/DoItList/skills/doitlist/`. Re-copy it; don't edit it here.
 

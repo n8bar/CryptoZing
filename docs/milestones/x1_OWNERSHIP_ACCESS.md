@@ -16,33 +16,33 @@ The primary evidence is commits `97ce5ba` and `984f664` (PRs #12 and #13), the 2
 
 ## Phase 1. [x] Establish policy boundaries.
 
-   1. [x] Add `ClientPolicy` and `InvoicePolicy`. %<7492>
-   2. [x] Permit authenticated creation/listing while restricting view, update, delete, restore, and force-delete to the owning user. %<7493>
-   3. [x] Register both policies with Laravel's authorization layer. %<7494>
-   4. [x] Apply resource authorization to normal controller actions. %<7495>
-   5. [x] Keep index and trash queries scoped to the authenticated user. %<7496>
-   6. [x] Explicitly authorize restore and force-delete after loading trashed records by ID. %<7497>
+   1. [x] Add `ClientPolicy` and `InvoicePolicy`. %<1>
+   2. [x] Permit authenticated creation/listing while restricting view, update, delete, restore, and force-delete to the owning user. %<2>
+   3. [x] Register both policies with Laravel's authorization layer. %<3>
+   4. [x] Apply resource authorization to normal controller actions. %<4>
+   5. [x] Keep index and trash queries scoped to the authenticated user. %<5>
+   6. [x] Explicitly authorize restore and force-delete after loading trashed records by ID. %<6>
 
 ## Phase 2. [x] Standardize denied-state handling.
 
-   1. [x] Route authorization failures through shared exception handling. %<7501>
-   2. [x] Add a shared `403` view that does not expose the protected resource. %<7502>
-   3. [x] Align its visible message with the literal copy asserted by the feature test. %<7503>
-   4. [x] Follow the initial PR #12 policy pass with the PR #13 controller cleanup and denial-copy correction. %<7504>
+   1. [x] Route authorization failures through shared exception handling. %<10>
+   2. [x] Add a shared `403` view that does not expose the protected resource. %<11>
+   3. [x] Align its visible message with the literal copy asserted by the feature test. %<12>
+   4. [x] Follow the initial PR #12 policy pass with the PR #13 controller cleanup and denial-copy correction. %<13>
 
 ## Phase 3. [x] Verify the milestone.
 
-   1. [x] Prove one user cannot view another user's client. %<7506>
-   2. [x] Prove one user cannot view another user's invoice. %<7507>
-   3. [x] Assert both requests return `403` and render the friendly denial copy. %<7508>
-   4. [x] Record Ownership & Access as complete in PLAN. %<7509>
+   1. [x] Prove one user cannot view another user's client. %<15>
+   2. [x] Prove one user cannot view another user's invoice. %<16>
+   3. [x] Assert both requests return `403` and render the friendly denial copy. %<17>
+   4. [x] Record Ownership & Access as complete in PLAN. %<18>
 
 ## Exit Criteria
 
-- [x] Client and invoice policies enforce owner-only resource access. %<7511>
-- [x] Trash restore and permanent-delete paths authorize the loaded record. %<7512>
-- [x] Cross-user client and invoice requests return the shared safe `403` response. %<7513>
-- [x] The shipped behavior is represented by regression tests. %<7514>
+- [x] Client and invoice policies enforce owner-only resource access. %<20>
+- [x] Trash restore and permanent-delete paths authorize the loaded record. %<21>
+- [x] Cross-user client and invoice requests return the shared safe `403` response. %<22>
+- [x] The shipped behavior is represented by regression tests. %<23>
 
 ## Historical boundary
 

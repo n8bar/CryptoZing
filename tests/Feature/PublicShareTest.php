@@ -140,6 +140,8 @@ class PublicShareTest extends TestCase
         $response->assertHeader('X-Robots-Tag', 'noindex, nofollow, noarchive');
         $response->assertSee($invoice->number);
         $response->assertSee('<meta name="robots" content="noindex,nofollow,noarchive">', false);
+        // Links and requests from a public invoice carry only the origin, never the tokenized URL.
+        $response->assertSee('<meta name="referrer" content="strict-origin">', false);
         $response->assertSee('data-public-state="active"', false);
 
         Carbon::setTestNow();
@@ -157,6 +159,7 @@ class PublicShareTest extends TestCase
         $response->assertOk();
         $response->assertHeaderMissing('X-Robots-Tag');
         $response->assertDontSee('<meta name="robots" content="noindex,nofollow,noarchive">', false);
+        $response->assertDontSee('<meta name="referrer"', false);
     }
 
     public function test_public_print_returns_message_when_share_expired(): void

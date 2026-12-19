@@ -1,6 +1,6 @@
 # MS23 - Open Beta Product & Growth Iteration
 
-Status: Rescheduled draft for review; growth direction confirmed, exact phase scope not approved for implementation.
+Status: Phase 1 approved; Phases 2–7 await review.
 Drafted: 2026-09-09; moved to M23 on 2026-09-28.
 Parent: [PLAN.md](../PLAN.md)
 
@@ -43,24 +43,24 @@ CryptoZing leaves M23 with an evidence-backed post-launch discovery baseline, co
 
 ## Current Focus
 
-- Active phase: **None — milestone scope is awaiting review.**
-- Next action: review each phase's worklist in Do It List, starting with Phase 1. Each phase gets scoped to atomic Tasks when we visit it, nested as deep as its work needs.
+- Active phase: **Phase 1** — [23.1](../strategies/23.1_DISCOVERY_BASELINE_SURFACE_AUDIT.md).
+- Next action: work 23.1 §1 and §2. Review each later phase's worklist before it starts.
 
 ## Phase Rollup
 
-### [ ] Phase 1 — Post-launch discovery baseline and full-surface audit %<10547>
+### [ ] Phase 1 — Post-launch discovery baseline and full-surface audit %<2936>
 
 Strategy: [23.1](../strategies/23.1_DISCOVERY_BASELINE_SURFACE_AUDIT.md).
 
 Reconcile live crawl/index behavior with Search Console, Bing, Umami, referrer, branded-search, and repository evidence; inventory the active and legacy/recovery public surfaces plus intentional exclusions; approve a concrete audit rubric; verify the apex was re-crawled after the M21 cutover; and turn confirmed gaps into a prioritized finding register with accountable dispositions.
 
-### [ ] Phase 2 — Audience, positioning, and channel strategy %<10548>
+### [ ] Phase 2 — Audience, positioning, and channel strategy %<2937>
 
 Strategy: [23.2](../strategies/23.2_AUDIENCE_POSITIONING_CHANNELS.md).
 
 Choose the primary audience and hosted/self-hosted message hierarchy, map its problems and search intent to the right destination pages and calls to action, establish consistent branded identity where disambiguation is needed, and approve a ranked set of measurable channel experiments with owners, time/cost bounds, and stop/continue rules.
 
-### [ ] Phase 3 — SEO remediation and content alignment %<10549>
+### [ ] Phase 3 — SEO remediation and content alignment %<2938>
 
 Strategy: [23.3](../strategies/23.3_SEO_STRATEGY_AND_REMEDIATION.md).
 
@@ -68,19 +68,19 @@ Resolve the prioritized technical, on-page, structured-data, internal-link, page
 
 After Phase 1, Phase 2 and the technical-only portion of Phase 3 may proceed in parallel. Audience-sensitive metadata, copy, or destination-page changes in Phase 3 wait for Phase 2 approval.
 
-### [ ] Phase 4 — Recurring practice and activation handoff %<10550>
+### [ ] Phase 4 — Recurring practice and activation handoff %<2939>
 
 Strategy: [23.4](../strategies/23.4_RECURRING_PRACTICE_HANDOFF.md).
 
 Run the first internal measurement/discovery review, document the repeatable operating playbook, add genuinely time-triggered measurement, content, engagement, and legitimate outreach reviews to [`milestones.ics`](../milestones.ics) with owners, expected outputs, and decision thresholds, and prepare the first low-cost marketing experiment as a ready-to-run brief. Spending, public posting, or contacting third parties remains outside the milestone unless separately authorized.
 
-### [ ] Phase 5 — Product backlog selection and feature specifications %<10551>
+### [ ] Phase 5 — Product backlog selection and feature specifications %<2940>
 
 Strategy: [23.5](../strategies/23.5_BACKLOG_SELECTION_SPECS.md).
 
 Select only the backlog features justified by open-beta evidence and remaining capacity, approve the canonical feature requirements and acceptance boundaries, identify dependencies and rollout risk, and reforecast the milestone before code begins if the selected bundle cannot fit the current schedule. Candidates for the bundle include watching the addresses of deleted invoices ([#198](https://github.com/n8bar/CryptoZing/issues/198)).
 
-### [ ] Phase 6 — Dev implementation and thorough verification %<10552>
+### [ ] Phase 6 — Dev implementation and thorough verification %<2941>
 
 Strategy: [23.6](../strategies/23.6_DEV_BUILD_AND_VERIFICATION.md).
 
@@ -88,7 +88,7 @@ Implement each selected feature on dev from its approved spec and strategy, incl
 
 Independent selected features may use separate path-scoped workstreams after their specs are approved. If payment-event webhooks are selected, define signed events, consumer replay handling, delivery retries, and operational verification in their approved spec and strategy.
 
-### [ ] Phase 7 — Controlled production rollout and live validation %<10553>
+### [ ] Phase 7 — Controlled production rollout and live validation %<2942>
 
 Strategy: [23.7](../strategies/23.7_PRODUCTION_ROLLOUT.md).
 
@@ -98,23 +98,9 @@ Release only the dev-verified feature set through the approved production proced
 
 Detailed ordered work belongs to the phase strategies and rolls up here.
 
-- [ ] A dated baseline records the available Google, Bing, Umami, referrer, and conversion-proxy evidence without credentials, personal data, or tokenized URLs; the M21 apex re-crawl question has a clear verdict or an explicit external-wait owner and recheck date. %<10555>
-- [ ] A surface matrix accounts for each canonical ordinary public URL and each dynamic/private route pattern, including `/help`, the configured donation surface, and retained legacy/recovery hosts, and records the applicable ownership, intended index state, sitemap/canonical treatment, analytics boundary, audience, call to action, and disposition without storing live tokens or client identifiers. %<10556>
-- [ ] Phase 1 approves a repeatable audit rubric covering status and redirect behavior, canonical and sitemap inclusion/exclusion, metadata and applicable structured-data validation, representative mobile/accessibility checks, and explicit performance thresholds or a documented baseline-only treatment. %<10557>
-- [ ] Every intended index surface on `cryptozing.app` passes the approved rubric at its preferred HTTPS apex URL; private, authenticated, staging, and tokenized invoice route classes remain excluded as intended, while third-party profiles and legacy/recovery hosts pass their separately recorded redirect/canonical/noindex disposition. %<10558>
-- [ ] Navigation from a tokenized invoice route cannot place its token, client data, or full private URL into analytics or referrer records on a measured public page. %<10559>
-- [ ] The inherited [`cryptozing-site#4`](https://github.com/n8bar/cryptozing-site/issues/4) manifest MIME defect is fixed and verified. `/index.html` remains absent unless crawl or referrer evidence justifies a different disposition. %<10560>
-- [ ] Every finding is verified fixed or assigned to named future exit criteria with an accepted rationale; no issue is treated as complete merely because it was filed. %<10561>
-- [ ] Publishing maintains an accurate canonical sitemap and sends added, meaningfully updated, redirected, and removed URL states through IndexNow with recorded outcomes and failure redelivery; unchanged URLs are not bulk-resubmitted on a schedule. %<10562>
-- [ ] The audience, positioning, query/destination map, channel priorities, measurement definitions, and bounded experiment plan are approved without contradicting product behavior or content promises. %<10563>
-- [ ] [`CONTENT_PLAN.md`](../CONTENT_PLAN.md) priorities and relevant public copy/internal links reflect the approved evidence where a change is warranted; time-sensitive claims have been revalidated, and no date/content change is made merely to manufacture freshness or keyword variants. %<10564>
-- [ ] At least one low-cost marketing experiment has an approved, ready-to-run brief with its audience, message, channel, owner, time/cost bound, measurement, and stop/continue rule; any separately authorized execution result is recorded without exposing credentials, personal data, or tokenized URLs. %<10565>
-- [ ] A durable operating playbook and at least a 90-day recurring cadence exist for measurement, crawl/index review, content decisions, engagement, and legitimate outreach; the first internal review is complete, and calendar behavior plus milestone schedule consistency are verified locally. %<10566>
-- [ ] Phase 5 names the complete M23 product bundle: each candidate feature is explicitly selected or left in the backlog, dependencies and risks are recorded, and the milestone schedule is confirmed or updated before implementation. %<10567>
-- [ ] Every selected feature has approved canonical requirements and phase strategies before their code work starts. %<10568>
-- [ ] Every selected feature, including payment-event webhooks if selected, passes its targeted and regression tests, the full Sail suite, applicable browser/mobile/accessibility review, and a recorded dev acceptance verdict with no unresolved release-blocking finding. %<10570>
-- [ ] The selected feature set is deployed only after rollout approval, then passes migration verification, live functional smoke coverage, public/content-promises regression checks where affected, service-health checks, and a recorded production verdict with an exercised or still-valid backout path. %<10571>
-- [ ] The [content promises catalog](../CONTENT_PROMISES.md) has been checked against every public claim changed or introduced by M23, with any new promise recorded and reconciled before closure. %<10572>
+- [ ] Each Phase's closeout and verifications pass. %<2944>
+- [ ] Live check passes. %<2945>
+- [ ] Milestone close-out passes. %<2946>
 
 ## Handoff from M21
 

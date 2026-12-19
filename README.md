@@ -2,7 +2,7 @@
 
 **Invoice Bitcoin today - track payments on-chain.**
 
-CryptoZing is a self-hosted Bitcoin invoicing app built for people who want clear USD-denominated invoices, straightforward Bitcoin payment flows, and reliable on-chain payment tracking.
+CryptoZing is a Bitcoin invoicing app built for people who want clear USD-denominated invoices, straightforward Bitcoin payment flows, and reliable on-chain payment tracking.
 
 Create an invoice in USD, present a live BTC quote and QR code your client can trust, assign a unique payment address, and let CryptoZing watch the chain for payment activity from send to settle. No manual checking. No guesswork. Just clean invoices, an easy payment path, and real on-chain signals.
 
@@ -59,7 +59,7 @@ That means:
 - **Accurate** - USD-first quoting with partial payment awareness
 - **On-chain aware** - payment visibility from send to settle
 - **Delivery-ready** - email sends with status logging
-- **Self-hostable** - run it on your own infrastructure
+- **Built to self-host** - we don't know of anyone running their own copy yet; if you try, you're a pioneer, and we'd love to hear how it goes
 
 ## How it works
 

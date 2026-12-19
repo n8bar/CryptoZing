@@ -7,6 +7,7 @@
 
     @if (!empty($public))
         <meta name="robots" content="noindex,nofollow,noarchive">
+        <meta name="referrer" content="strict-origin">
     @endif
 
     @php

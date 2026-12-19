@@ -15,49 +15,49 @@ PLAN defined the observability and safety pass in `05dde78` and added wallet val
 
 ## Phase 1. [x] Define the operational signal boundary.
 
-   1. [x] Identify payment detection, BTC-rate retrieval, queued/delivered mail, and public-link access as the first structured-log surfaces. %<7938>
-   2. [x] Require invoice, delivery, transaction, status, and request context where appropriate. %<7939>
-   3. [x] Avoid logging raw public tokens by recording a one-way token hash. %<7940>
-   4. [x] Define database and cache checks for the health endpoint. %<7941>
-   5. [x] Add wallet-key validation and derivation failure handling to the milestone before implementation. %<7942>
+   1. [x] Identify payment detection, BTC-rate retrieval, queued/delivered mail, and public-link access as the first structured-log surfaces. %<419>
+   2. [x] Require invoice, delivery, transaction, status, and request context where appropriate. %<420>
+   3. [x] Avoid logging raw public tokens by recording a one-way token hash. %<421>
+   4. [x] Define database and cache checks for the health endpoint. %<422>
+   5. [x] Add wallet-key validation and derivation failure handling to the milestone before implementation. %<423>
 
 ## Phase 2. [x] Instrument core payment, rate, delivery, and public flows.
 
-   1. [x] Log detected payment identity, sats, invoice status, and outstanding sats. %<7951>
-   2. [x] Log failed BTC-rate responses and exceptions. %<7952>
-   3. [x] Log successful rate-cache refreshes with source and value context. %<7953>
-   4. [x] Log queued and sent invoice deliveries with invoice, delivery, type, and recipient context. %<7954>
-   5. [x] Log public-print access with invoice ID, hashed token, active state, and request IP. %<7955>
+   1. [x] Log detected payment identity, sats, invoice status, and outstanding sats. %<432>
+   2. [x] Log failed BTC-rate responses and exceptions. %<433>
+   3. [x] Log successful rate-cache refreshes with source and value context. %<434>
+   4. [x] Log queued and sent invoice deliveries with invoice, delivery, type, and recipient context. %<435>
+   5. [x] Log public-print access with invoice ID, hashed token, active state, and request IP. %<436>
 
 ## Phase 3. [x] Replace the static health response with dependency checks.
 
-   1. [x] Add an invokable health controller. %<8336>
-   2. [x] Probe the database with a lightweight query. %<8337>
-   3. [x] Probe cache by writing and reading a short-lived key. %<8338>
-   4. [x] Return `200` only when both checks pass; return `500` with per-check booleans otherwise. %<8339>
-   5. [x] Log dependency-check failures without returning exception details to the caller. %<8340>
+   1. [x] Add an invokable health controller. %<817>
+   2. [x] Probe the database with a lightweight query. %<818>
+   3. [x] Probe cache by writing and reading a short-lived key. %<819>
+   4. [x] Return `200` only when both checks pass; return `500` with per-check booleans otherwise. %<820>
+   5. [x] Log dependency-check failures without returning exception details to the caller. %<821>
 
 ## Phase 4. [x] Guard wallet derivation failures.
 
-   1. [x] Keep syntactic public-key validation in the wallet request. %<8342>
-   2. [x] Derive an address before accepting a saved wallet key so invalid inputs fail early. %<8343>
-   3. [x] Preserve submitted input and return a field-level wallet error on derivation failure. %<8344>
-   4. [x] Catch invoice-creation derivation failures around the transaction. %<8345>
-   5. [x] Redirect to Wallet Settings with a friendly corrective message instead of surfacing an exception. %<8346>
+   1. [x] Keep syntactic public-key validation in the wallet request. %<823>
+   2. [x] Derive an address before accepting a saved wallet key so invalid inputs fail early. %<824>
+   3. [x] Preserve submitted input and return a field-level wallet error on derivation failure. %<825>
+   4. [x] Catch invoice-creation derivation failures around the transaction. %<826>
+   5. [x] Redirect to Wallet Settings with a friendly corrective message instead of surfacing an exception. %<827>
 
 ## Phase 5. [x] Close the milestone.
 
-   1. [x] Record structured logging, health checks, public/error safeguards, and xpub validation in completed PLAN. %<8348>
-   2. [x] Leave richer metrics, dashboards, and wallet guidance to later milestones. %<8349>
-   3. [x] Preserve existing external-service timeout and mail-alias safeguards while adding the new signals. %<8350>
+   1. [x] Record structured logging, health checks, public/error safeguards, and xpub validation in completed PLAN. %<829>
+   2. [x] Leave richer metrics, dashboards, and wallet guidance to later milestones. %<830>
+   3. [x] Preserve existing external-service timeout and mail-alias safeguards while adding the new signals. %<831>
 
 ## Exit Criteria
 
-- [x] Core payment, rate, delivery, and public-access paths emit structured operational logs. %<8352>
-- [x] Public access logs do not contain the raw share token. %<8353>
-- [x] `/health` reflects database and cache availability with an appropriate HTTP status. %<8354>
-- [x] Invalid public wallet keys are rejected by a real derivation attempt before save. %<8355>
-- [x] Invoice derivation failures return the user to Wallet Settings with recoverable input and guidance. %<8356>
+- [x] Core payment, rate, delivery, and public-access paths emit structured operational logs. %<833>
+- [x] Public access logs do not contain the raw share token. %<834>
+- [x] `/health` reflects database and cache availability with an appropriate HTTP status. %<835>
+- [x] Invalid public wallet keys are rejected by a real derivation attempt before save. %<836>
+- [x] Invoice derivation failures return the user to Wallet Settings with recoverable input and guidance. %<837>
 
 ## Historical boundary
 
