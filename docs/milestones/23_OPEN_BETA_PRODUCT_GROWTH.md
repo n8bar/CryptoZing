@@ -78,7 +78,7 @@ Run the first internal measurement/discovery review, document the repeatable ope
 
 Strategy: [23.5](../strategies/23.5_BACKLOG_SELECTION_SPECS.md).
 
-Select only the backlog features justified by open-beta evidence and remaining capacity, approve the canonical feature requirements and acceptance boundaries, identify dependencies and rollout risk, and reforecast the milestone before code begins if the selected bundle cannot fit the current schedule. Candidates for the bundle include watching the addresses of deleted invoices ([#198](https://github.com/n8bar/CryptoZing/issues/198)).
+Select only the backlog features justified by open-beta evidence and remaining capacity, approve the canonical feature requirements and acceptance boundaries, identify dependencies and rollout risk, and reforecast the milestone before code begins if the selected bundle cannot fit the current schedule. Candidates for the bundle include watching the addresses of deleted invoices ([#198](https://github.com/n8bar/CryptoZing/issues/198)) and letting recipients report a bad invoice, with bans that stop the account's invoices ([#236](https://github.com/n8bar/CryptoZing/issues/236)).
 
 ### [ ] Phase 6 — Dev implementation and thorough verification %<2941>
 
