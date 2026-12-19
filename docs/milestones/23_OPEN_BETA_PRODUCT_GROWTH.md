@@ -44,7 +44,7 @@ CryptoZing leaves M23 with an evidence-backed post-launch discovery baseline, co
 ## Current Focus
 
 - Active phase: **Phase 2** — [23.2](../strategies/23.2_AUDIENCE_POSITIONING_CHANNELS.md).
-- Next action: work 23.2 §1. Review each later phase's worklist before it starts.
+- Next action: work 23.2 §2. Review each later phase's worklist before it starts.
 
 ## Phase Rollup
 
