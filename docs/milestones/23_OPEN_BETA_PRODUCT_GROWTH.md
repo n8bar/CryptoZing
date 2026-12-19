@@ -1,6 +1,6 @@
 # MS23 - Open Beta Product & Growth Iteration
 
-Status: Phase 1 approved; Phases 2–7 await review.
+Status: Phase 1 complete; Phases 2–7 await review.
 Drafted: 2026-09-09; moved to M23 on 2026-09-28.
 Parent: [PLAN.md](../PLAN.md)
 
@@ -43,14 +43,14 @@ CryptoZing leaves M23 with an evidence-backed post-launch discovery baseline, co
 
 ## Current Focus
 
-- Active phase: **Phase 1** — [23.1](../strategies/23.1_DISCOVERY_BASELINE_SURFACE_AUDIT.md).
-- Next action: work 23.1 §1 and §2. Review each later phase's worklist before it starts.
+- Active phase: **Phase 2** — [23.2](../strategies/23.2_AUDIENCE_POSITIONING_CHANNELS.md).
+- Next action: review the 23.2 worklist. Review each later phase's worklist before it starts.
 
 ## Phase Rollup
 
-### [ ] Phase 1 — Post-launch discovery baseline and full-surface audit %<2936>
+### [x] Phase 1 — Post-launch discovery baseline and full-surface audit %<2936>
 
-Strategy: [23.1](../strategies/23.1_DISCOVERY_BASELINE_SURFACE_AUDIT.md).
+Verdict: pass. Strategy: [x23.1](../strategies/x23.1_DISCOVERY_BASELINE_SURFACE_AUDIT.md).
 
 Reconcile live crawl/index behavior with Search Console, Bing, Umami, referrer, branded-search, and repository evidence; inventory the active and legacy/recovery public surfaces plus intentional exclusions; approve a concrete audit rubric; verify the apex was re-crawled after the M21 cutover; and turn confirmed gaps into a prioritized finding register with accountable dispositions.
 

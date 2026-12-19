@@ -17,8 +17,8 @@ Use [`docs/BACKLOG.md`](BACKLOG.md) for post-MVP work only.
 ## Current
 - Active milestone:
   - **MS23 - Open Beta Product & Growth Iteration** — Phase 1 approved and active; Phases 2–7 await review. Content-publish gate cleared.
-- Status: `MS22 closed — line items and the polling developer API are live on prod. M23 Phase 1 active; Phases 2–7 await review.`
-- Next action: Work [`docs/strategies/23.1_DISCOVERY_BASELINE_SURFACE_AUDIT.md`](strategies/23.1_DISCOVERY_BASELINE_SURFACE_AUDIT.md).
+- Status: `MS22 closed — line items and the polling developer API are live on prod. M23 Phase 1 complete; Phases 2–7 await review.`
+- Next action: Review [`docs/strategies/23.2_AUDIENCE_POSITIONING_CHANNELS.md`](strategies/23.2_AUDIENCE_POSITIONING_CHANNELS.md) before it starts.
 - Most recently completed milestone doc: [`docs/milestones/x22_LINE_ITEMS_DEVELOPER_API.md`](milestones/x22_LINE_ITEMS_DEVELOPER_API.md)
 
 ## Published Release Target
