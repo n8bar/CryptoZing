@@ -1,6 +1,6 @@
 # MS23 - Open Beta Product & Growth Iteration
 
-Status: Phase 1 complete; Phases 2–7 await review.
+Status: Phase 1 complete; Phase 2 approved; Phases 3–7 await review.
 Drafted: 2026-09-09; moved to M23 on 2026-09-28.
 Parent: [PLAN.md](../PLAN.md)
 
@@ -44,7 +44,7 @@ CryptoZing leaves M23 with an evidence-backed post-launch discovery baseline, co
 ## Current Focus
 
 - Active phase: **Phase 2** — [23.2](../strategies/23.2_AUDIENCE_POSITIONING_CHANNELS.md).
-- Next action: review the 23.2 worklist. Review each later phase's worklist before it starts.
+- Next action: work 23.2 §1. Review each later phase's worklist before it starts.
 
 ## Phase Rollup
 
