@@ -19,7 +19,7 @@ CryptoZing leaves M23 with an evidence-backed post-launch discovery baseline, co
 ## Scope Decisions
 
 - Inventory every owned public surface and its job before changing it, including active URLs, route classes, retained recovery/legacy hosts, and public project profiles. Record the applicable audience, serving owner, index/noindex state, sitemap and canonical treatment, analytics boundary, primary call to action, and current disposition.
-- Begin with the audiences already supported by the product — freelancers, builders, merchants, and Bitcoin-friendly operators — but use evidence to choose whom CryptoZing should address first. Distinguish hosted open-beta prospects from technical self-hosters; treat invoice recipients as a trust-and-clarity audience, not a search-acquisition surface.
+- Address independent sellers who bill in dollars and want Bitcoin paid straight to their own wallet: the freelancers, builders, merchants, and Bitcoin-friendly operators the product already serves. Lead with the hosted open beta; self-hosters are pioneers. Treat invoice recipients as a trust-and-clarity audience, not a search-acquisition surface.
 - Keep positioning inside shipped capability and the [`CONTENT_PROMISES.md`](../CONTENT_PROMISES.md) boundaries: USD-first invoicing, watch-only wallet integration, unique invoice addresses, noncustodial settlement, and on-chain tracking. Do not imply Lightning, perpetual zero pricing, perfect attribution under wallet reuse, or other unshipped behavior.
 - Revalidate time-sensitive product, competitor, availability, and pricing claims before retaining or redistributing them. Structured data must describe supported facts; do not invent prices, ratings, reviews, authorship, or organizational relationships to qualify for a search presentation.
 - Treat search and marketing as one evidence loop without collapsing their roles. Search work owns crawlability, page quality, query alignment, and discoverability; marketing work owns audience, message, channel, offer, and experiment decisions.
@@ -58,7 +58,7 @@ Reconcile live crawl/index behavior with Search Console, Bing, Umami, referrer, 
 
 Strategy: [23.2](../strategies/23.2_AUDIENCE_POSITIONING_CHANNELS.md).
 
-Choose the primary audience and hosted/self-hosted message hierarchy, map its problems and search intent to the right destination pages and calls to action, establish consistent branded identity where disambiguation is needed, and approve a ranked set of measurable channel experiments with owners, time/cost bounds, and stop/continue rules.
+Map the audience's problems and search intent to the right destination pages and calls to action, establish consistent branded identity where disambiguation is needed, and approve a ranked set of measurable channel experiments with owners, time/cost bounds, and stop/continue rules.
 
 ### [ ] Phase 3 — SEO remediation and content alignment %<2938>
 
