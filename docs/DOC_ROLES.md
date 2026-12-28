@@ -8,6 +8,7 @@ Canonical reference for what each tracked doc is for, and the rules about how th
 - [`docs/PRODUCT_SPEC.md`](PRODUCT_SPEC.md) — global product behavior and invariants.
 - [`docs/BACKLOG.md`](BACKLOG.md) — post-MVP and deferred work only.
 - [`docs/UX_GUARDRAILS.md`](UX_GUARDRAILS.md) — global UX, accessibility, and interaction rules.
+- [`docs/GROWTH.md`](GROWTH.md) — audience, positioning, search map, brand identity, and channel experiments.
 
 Keep these in sync with every merge or scope change.
 

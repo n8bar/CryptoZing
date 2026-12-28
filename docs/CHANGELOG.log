@@ -1131,3 +1131,6 @@ Line items and the polling developer API are live on prod, and every exit criter
 
 2026-11-29 | M23 phase worklists drafted
 Each M23 phase has a draft strategy doc, imported into the Do It List under its phase. Phase 3 adds a 2026–2027 SEO strategy that covers AI answers, plus AI tools for the SEO work. Each phase is scoped further when its review comes up. The milestone doc and README link the strategies.
+
+2026-12-28 | M23 Phase 2 closed
+The audience, positioning, search map, brand identity, and ranked channel experiments are approved and live in docs/GROWTH.md, now listed in DOC_ROLES and the README. The phase strategy carries the x prefix. Phase 3 is next, pending review.
