@@ -44,7 +44,7 @@ CryptoZing leaves M23 with an evidence-backed post-launch discovery baseline, co
 ## Current Focus
 
 - Active phase: **Phase 3** — [23.3](../strategies/23.3_SEO_STRATEGY_AND_REMEDIATION.md).
-- Next action: work 23.3 §1. Review each later phase's worklist before it starts.
+- Next action: work 23.3 §2. Review each later phase's worklist before it starts.
 
 ## Phase Rollup
 
