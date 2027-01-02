@@ -9,7 +9,7 @@ Canonical reference for what each tracked doc is for, and the rules about how th
 - [`docs/BACKLOG.md`](BACKLOG.md) — post-MVP and deferred work only.
 - [`docs/UX_GUARDRAILS.md`](UX_GUARDRAILS.md) — global UX, accessibility, and interaction rules.
 - [`docs/GROWTH.md`](GROWTH.md) — audience, positioning, search map, brand identity, and channel experiments.
-- [`docs/SEO_STRATEGY.md`](SEO_STRATEGY.md) — technical, content, structured data, trust, AI-answer, and measurement rules for search.
+- [`docs/SEO_GUARDRAILS.md`](SEO_GUARDRAILS.md) — technical, content, structured data, trust, AI-answer, and measurement rules for search.
 
 Keep these in sync with every merge or scope change.
 

@@ -1,6 +1,6 @@
-# SEO Strategy
+# SEO Guardrails
 
-How CryptoZing earns a place in search results and AI answers through 2027. It covers the app's public pages (`/`, `/help`, `/terms`, `/privacy`, `/donate`) and the content site (`/learn/`). Who we're writing for and which page answers which search live in [`GROWTH.md`](GROWTH.md). The sources behind each rule are in [`research/seo-2026-2027.md`](research/seo-2026-2027.md).
+Rules every public page and publish follows to earn a place in search results and AI answers through 2027. They cover the app's public pages (`/`, `/help`, `/terms`, `/privacy`, `/donate`) and the content site (`/learn/`). Who we're writing for and which page answers which search live in [`GROWTH.md`](GROWTH.md). The sources behind each rule are in [`research/seo-2026-2027.md`](research/seo-2026-2027.md).
 
 ## 1. Technical
 
@@ -71,15 +71,12 @@ How CryptoZing earns a place in search results and AI answers through 2027. It c
 
 ## 7. AI tools
 
-| Job | Tool | A person checks |
-|---|---|---|
-| Query and topic research | Claude, with Bing Keyword Research | Nate picks the terms that join the search map |
-| Content audits against the people-first questions | Claude | Nate reads each gap before it becomes an issue |
-| Title and description drafts | Claude | Nate approves each before publish |
-| Structured data drafts | Claude | the Rich Results Test passes and the markup matches the page |
-| AI answer checks | each assistant, run by Claude in Nate's browser | Nate runs the ones that need his sign-in |
+Use any tool for any job. A person checks the output here:
 
-No AI tool publishes. Every public change goes through Nate.
+1. Research: Nate picks the terms that join the search map.
+2. Content audits: Nate reads each gap before it becomes an issue.
+3. Public text, titles and descriptions included: Nate approves it before publish.
+4. Structured data: it passes the Rich Results Test and matches the page.
 
 ## 8. Review dates
 
@@ -88,5 +85,5 @@ No AI tool publishes. Every public change goes through Nate.
    1. Run the question set.
    2. Read the Search Console and Bing AI reports.
    3. Check Google's, Bing's, and the assistants' guidance for changes, and update the research doc.
-   4. Update this strategy where the evidence calls for it.
+   4. Update these guardrails where the evidence calls for it.
 3. 2027-12-01: full review, and write the 2028 strategy.
