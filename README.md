@@ -207,6 +207,7 @@ docker/      Container setup
 - Product spec: [`docs/PRODUCT_SPEC.md`](docs/PRODUCT_SPEC.md)
 - Backlog: [`docs/BACKLOG.md`](docs/BACKLOG.md)
 - Growth: [`docs/GROWTH.md`](docs/GROWTH.md)
+- SEO strategy: [`docs/SEO_STRATEGY.md`](docs/SEO_STRATEGY.md)
 - Changelog: [`docs/CHANGELOG.log`](docs/CHANGELOG.log)
 - Quick start: [`docs/ops/get-live/QUICK_START.md`](docs/ops/get-live/QUICK_START.md)
 - Self-host guide: [`docs/ops/get-live/README.md`](docs/ops/get-live/README.md)
